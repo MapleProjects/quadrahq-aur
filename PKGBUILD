@@ -50,7 +50,7 @@ package() {
     "$pkgdir/usr/share/applications/org.quadrahq.Quadra.desktop"
   install -Dm644 data/org.quadrahq.Quadra.xml \
     "$pkgdir/usr/share/mime/packages/org.quadrahq.Quadra.xml"
-  install -Dm644 flatpak/org.quadrahq.Quadra.metainfo.xml \
+  install -Dm644 build/flatpak/org.quadrahq.Quadra.metainfo.xml \
     "$pkgdir/usr/share/metainfo/org.quadrahq.Quadra.metainfo.xml"
   install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
   install -d "$pkgdir/usr/share/icons"
